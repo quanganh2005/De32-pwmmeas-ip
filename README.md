@@ -86,5 +86,5 @@ Hệ thống dùng `axi_timer_0` tự phát xung PWM mẫu nối vòng qua dây 
 
 ## 5. Báo cáo & Video Demo
 
-- **Báo cáo PDF:** `report/BaoCao_De32_pwmmeas_ip.pdf` *(cập nhật sau khi xuất bản cuối từ LaTeX)*
-- **Video Demo kit chạy thực tế:** *(đang cập nhật link Google Drive)*
+- **Báo cáo PDF:** [Bao_Cao_TKHTN_De32_Pham_Quang_Anh.pdf](report/Bao_Cao_TKHTN_De32_Pham_Quang_Anh.pdf)
+- **Video Demo kit chạy thực tế:** [Xem video trên Google Drive](https://drive.google.com/file/d/17a7diHoVGxA8MUtklwQn32eGyYJ98Lrv/view?usp=sharing)
